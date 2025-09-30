@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.log
+
+# venv
+.venv/
+env/
+venv/
+ENV/
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Compiled
+dist/
+build/
+*.egg-info/
+
+# Coverage / test
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Local configs
+config_local.py
